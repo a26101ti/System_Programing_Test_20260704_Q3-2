@@ -1,0 +1,11 @@
+def mask_3rd(s):
+    if len(s) < 3:
+        return s
+    target = s[2]
+    result = ""
+    for i, ch in enumerate(s):
+        if i != 2 and ch == target:
+            result += "*"
+        else:
+            result += ch
+    return result
